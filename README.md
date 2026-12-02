@@ -7,6 +7,7 @@ A personal collection of solutions, scripts, and writeups for annual December co
 ### 2026
 - **[Advent of Code 2026](./2026/advent-of-code)** — Rust
   - [Day 1: Dusty Shed](./2026/advent-of-code/day-1) ([Puzzle](https://adventofcode.com/2026/day/1))
+  - [Day 2: Fulminating Farmland](./2026/advent-of-code/day-2) ([Puzzle](https://adventofcode.com/2026/day/2))
 
 ### 2024
 - **[Advent of Code 2024](./2024/Advent-of-Code-2024)** — Go & JavaScript (Days 1–14, 19)
